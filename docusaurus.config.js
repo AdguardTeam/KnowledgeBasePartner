@@ -38,7 +38,7 @@ module.exports = {
   themes: ['docusaurus-theme-search-typesense'],
   i18n: {
     defaultLocale: 'en',
-    locales: ['en', 'ru'],
+    locales: ['en'],
   },
   headTags: [
     {
@@ -84,10 +84,6 @@ module.exports = {
           to: AG_PARTNER_WEBSITE_URL,
           position: 'left',
           label: 'official_website',
-        },
-        {
-          type: 'localeDropdown',
-          position: 'right',
         },
         {
           href: 'https://github.com/AdguardTeam/KnowledgeBasePartner',
