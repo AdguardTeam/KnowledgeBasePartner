@@ -21,9 +21,9 @@ To request a promo code, you need an affiliate account in the AdGuard Partner Po
 | AdGuard VPN | Up to 80% | 2-year subscription |
 | AdGuard DNS | 20% | 1-year AdGuard DNS Personal subscription |
 
-A code works only for the plan it was issued for. For example, a standard AdGuard VPN code doesn’t apply to a 1-year subscription, and an AdGuard DNS code doesn’t apply to AdGuard DNS Team.
+*Discounts as of 14 October 2026*
 
-Last updated: 14 Oct 2026
+A code works only for the plan it was issued for. For example, a standard AdGuard VPN code doesn’t apply to a 1-year subscription, and an AdGuard DNS code doesn’t apply to AdGuard DNS Team.
 
 If you mostly promote AdGuard VPN, see the [AdGuard VPN affiliate program](https://adguardpartner.com/en/vpn-affiliate-program.html) page for more ideas.
 

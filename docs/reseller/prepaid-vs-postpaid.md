@@ -17,7 +17,7 @@ AdGuard resellers pay for licenses in one of two ways. New resellers start with 
 | Discounts | Volume discounts from the reseller price list | Individual terms, including higher discounts |
 | API access | Usually not available | On request |
 
-Last updated: 14 Oct 2026
+*Billing terms as of 14 October 2026*
 
 ## Prepaid
 

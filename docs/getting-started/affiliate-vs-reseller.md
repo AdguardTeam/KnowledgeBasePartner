@@ -19,7 +19,7 @@ The AdGuard Partner Program has two programs. As an affiliate, you promote AdGua
 | Customer support | We support the customers you refer | You provide first-line support. Our technical team helps with complex issues |
 | Marketing tools | Affiliate links, promo codes, banners, promo pages | Marketing kit, product descriptions, technical documentation, banners |
 
-Last updated: 14 Oct 2026
+*Program comparison as of 14 October 2026*
 
 ## When to choose the affiliate program
 

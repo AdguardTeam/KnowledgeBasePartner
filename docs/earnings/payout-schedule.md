@@ -30,13 +30,13 @@ The minimum depends on your payout method. It’s set in your account currency: 
 | Crypto wallet (USDT TRC20) | $50 or €50 |
 | Wire transfer | $200 or €200 |
 
+*Minimums as of 14 October 2026*
+
 You’ll see the same amounts in the *Request payout* window.
 
 ## Maximum payout through Mellow
 
 Mellow can send up to $10,000 in one payout, including the 5.5% fee. If your balance is larger, we pay it in several parts. To avoid waiting, request payouts regularly so that your balance doesn’t grow above this limit.
-
-Last updated: 14 Oct 2026
 
 ## How to request a payout
 

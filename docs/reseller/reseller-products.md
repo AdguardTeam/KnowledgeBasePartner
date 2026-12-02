@@ -33,7 +33,7 @@ The discount depends on the total number of AdGuard Ad Blocker and AdGuard VPN l
 | 5,000–9,999 | 75% |
 | 10,000+ | 80% |
 
-Last updated: 14 Oct 2026
+*Discounts as of 14 October 2026*
 
 You’ll see your price per license when you [place an order](/reseller/ordering-licenses). For bulk purchases and volume discounts, email us at [b2b@adguard.com](mailto:b2b@adguard.com).
 

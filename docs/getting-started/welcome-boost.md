@@ -16,7 +16,7 @@ For 30 days after you sign up, you get our top commission rates on every AdGuard
 | AdGuard DNS Personal | 60% | 40–60% |
 | AdGuard DNS Team | 40% | 20–40% |
 
-Last updated: 14 Oct 2026
+*Rates as of 14 October 2026*
 
 If you mostly promote AdGuard VPN, see the [AdGuard VPN affiliate program](https://adguardpartner.com/en/vpn-affiliate-program.html) page.
 

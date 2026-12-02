@@ -22,7 +22,7 @@ This article is about fees on payouts. Payment fees on customer purchases are pa
 | Crypto wallet (USDT TRC20) | Free of charge (0%) |
 | Wire transfer | Ask partner support when we set up this method |
 
-Last updated: 14 Oct 2026
+*Fees as of 14 October 2026*
 
 When fees apply, they are deducted from the payout amount. Check the terms for your chosen method before requesting a payout. To choose or change your method, see [Payout methods](/earnings/payout-methods).
 

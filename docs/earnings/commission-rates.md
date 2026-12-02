@@ -32,7 +32,7 @@ After the Welcome Boost, your rates depend on your total earnings in the previou
 | $35,001–100,000 | 65% | 55% | 35% |
 | $100,001+ | 70% | 60% | 40% |
 
-Last updated: 14 Oct 2026
+*Rates as of 14 October 2026*
 
 If you mostly promote AdGuard VPN, see the [AdGuard VPN affiliate program](https://adguardpartner.com/en/vpn-affiliate-program.html) page.
 
@@ -42,7 +42,7 @@ If you mostly promote AdGuard VPN, see the [AdGuard VPN affiliate program](https
 - From the end of the Welcome Boost until the 1st of the next month, you get the rates of the first tier.
 - Tiers are always calculated in US dollars. If your account is in euros, each sale is converted to US dollars at the exchange rate on the day of the sale.
 
-For example, if you earned $12,000 in May, from 1 Jun you get 60% for AdGuard Ad Blocker, 50% for AdGuard VPN and AdGuard DNS Personal, and 30% for AdGuard DNS Team.
+For example, if you earned $12,000 in May, from 1 June you get 60% for AdGuard Ad Blocker, 50% for AdGuard VPN and AdGuard DNS Personal, and 30% for AdGuard DNS Team.
 
 ## Where to see your rates
 
