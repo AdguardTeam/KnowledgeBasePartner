@@ -21,7 +21,7 @@ module.exports = {
       removeLegacyPostBuildHeadAttribute: true,
     },
   },
-  title: 'AdGuard Partner program',
+  title: 'AdGuard Partners',
   tagline: 'Knowledge Base for AdGuard Partner program',
   url: url,
   baseUrl: baseUrl,
