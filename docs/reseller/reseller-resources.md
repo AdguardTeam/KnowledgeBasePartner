@@ -16,7 +16,7 @@ In the left menu of the [Partner Portal](/getting-started/partner-portal-overvie
 - **Media materials:** logos, banners, illustrations, and more.
 - **Redeem page:** for AdGuard Ad Blocker, AdGuard VPN, and AdGuard DNS, a page where customers activate license keys or link them to their account. Click *Copy link to Redeem page*. See [License management](/reseller/license-management).
 
-![Resources page with product description, installer, media materials, and the redeem page link](https://cdn.adtidy.org/content/kb/partner/reseller/reseller-reseller-resources-page.png)
+![Resources page with product description, installer, media materials, and the redeem page link](https://cdn.adtidy.org/content/kb/partner/reseller/reseller-reseller-resources-page.png?v=20261203)
 
 ## Setup links for mobile devices
 

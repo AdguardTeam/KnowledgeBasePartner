@@ -36,7 +36,7 @@ Fees depend on your payout method. For example, we charge a 5.5% fee on payouts 
 
 1. Click *Save*.
 
-    ![Add payout method window with PayPal selected and the PayPal account field](https://cdn.adtidy.org/content/kb/partner/earnings/earnings-payout-methods-add-paypal.png)
+    ![Add payout method window with PayPal selected and the PayPal account field](https://cdn.adtidy.org/content/kb/partner/earnings/earnings-payout-methods-add-paypal.png?v=20261203)
 
 You’ll see *Payout method added*.
 
@@ -56,7 +56,7 @@ Mellow is a payment service that pays to bank cards and other methods, such as W
 
 1. Click *Bind account*. By binding your account, you accept the Mellow.io Offer Agreement.
 
-    ![Mellow.io window with the email field and the Bind account button](https://cdn.adtidy.org/content/kb/partner/earnings/earnings-payout-methods-bind-mellow.png)
+    ![Mellow.io window with the email field and the Bind account button](https://cdn.adtidy.org/content/kb/partner/earnings/earnings-payout-methods-bind-mellow.png?v=20261203)
 
 1. If we created a new Mellow.io account for you, use the link sent to your email address to add your payment details in Mellow.io.
 
