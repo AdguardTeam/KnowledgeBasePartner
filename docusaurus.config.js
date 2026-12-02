@@ -141,6 +141,7 @@ module.exports = {
           editUrl:
             'https://github.com/AdguardTeam/KnowledgeBasePartner/edit/master/',
         },
+        blog: false,
         theme: {
           customCss: require.resolve('./src/css/custom.css'),
         },
