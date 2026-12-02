@@ -23,8 +23,8 @@ Your AdGuard Partner Portal account is separate from the AdGuard account you may
     - *Email*: the email address you’ll use to log in.
     - *Password*: at least eight characters. We don’t accept passwords that appear in public databases of leaked passwords.
     - *Account currency*: US dollars or euros. You won’t be able to change it later.
-    - *How can we contact you for urgent messages?*: for example, your Telegram or WhatsApp contact.
-    - *Where would you like to promote our products?*: the URL of your website or social media page.
+    - *Contact for urgent messages*: for example, your Telegram or WhatsApp contact.
+    - *Promotion channels*: the URL of your website or social media page.
 
 1. Accept the Privacy policy and the Terms and conditions. If you want to get AdGuard partner news and special offers, select the checkbox for it.
 

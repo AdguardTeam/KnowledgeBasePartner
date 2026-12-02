@@ -39,9 +39,9 @@ No. We pay only for sales and renewals, not for clicks, installs, or sign-ups.
 
 Yes. Sales with your promo code are always credited to you.
 
-### The customer clicked my link, but the sale went to another partner. Why?
+### The customer clicked my link, but the sale went to another affiliate. Why?
 
-After clicking your link, the customer may have clicked another partner’s link before installing the app. They may also have installed the app earlier through another partner’s link, or paid with another partner’s promo code. See [Why a sale wasn’t credited](/tracking/missing-conversions).
+After clicking your link, the customer may have clicked another affiliate’s link before installing the app. They may also have installed the app earlier through another affiliate’s link, or paid with another affiliate’s promo code. See [Why a sale wasn’t credited](/tracking/missing-conversions).
 
 ### Can I get promo codes for my site or channel, and how long are they valid?
 
