@@ -7,6 +7,8 @@ sidebar_position: 5
 
 The AdGuard Partner Portal is where you manage your participation in the AdGuard Partner Program. Here’s what each section of the left menu does.
 
+![Left menu of the AdGuard Partner Portal with Affiliate statistics, Promo tools, Payouts, Rates, FAQ, Support, and News*mobile](https://cdn.adtidy.org/content/kb/partner/getting-started/getting-started-partner-portal-overview-menu.png)
+
 ## Affiliate statistics
 
 Visits, downloads, installs, purchases, renewals, and your earnings. You can filter the statistics and group them into reports by date, country, subaccount, referral, product, or source. See [Affiliate statistics](/earnings/earnings-reports).

@@ -46,6 +46,8 @@ For each subaccount, you’ll see *Visits*, *Installations*, *Downloads*, *Regis
 
 Sales with [promo codes](/tracking/promo-codes) aren’t tied to a subaccount. You’ll find them under *No subaccount*.
 
+![Affiliate statistics report by subaccount with visits, installations, purchases, and revenue](https://cdn.adtidy.org/content/kb/partner/tracking/tracking-subaccounts-report.png)
+
 ## Subaccount and source are different things
 
 *Affiliate statistics* also has a *By source* report. It shows the websites and platforms where your visitors came from, such as a social network. You don’t add sources to your links: we detect them ourselves. Subaccounts are labels that you add.

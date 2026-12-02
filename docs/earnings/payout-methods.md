@@ -56,6 +56,8 @@ Mellow is a payment service that pays to bank cards and other methods, such as W
 
 1. Click *Bind account*. By binding your account, you accept the Mellow.io Offer Agreement.
 
+    ![Mellow.io window with the email field and the Bind account button](https://cdn.adtidy.org/content/kb/partner/earnings/earnings-payout-methods-bind-mellow.png)
+
 1. If we created a new Mellow.io account for you, use the link sent to your email address to add your payment details in Mellow.io.
 
 1. Verify your Mellow.io account. Mellow pays only to verified accounts. If your account isn’t verified, you’ll see *Verify your Mellow.io account* in the Partner Portal. Click *Go to Mellow.io* and follow the instructions there.
