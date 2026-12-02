@@ -45,7 +45,7 @@ A hold can last up to 90 days, or as long as we need to finish the review. After
 
 Before your first payout, we may also review your traffic sources and how you promote AdGuard.
 
-There’s no fixed holding period for commissions. Sales can take up to 48 hours to appear in your statistics, and referral commissions become available for withdrawal one day after they’re added to your balance.
+Sales can take up to 48 hours to appear in your statistics, and referral commissions become available for withdrawal one day after they’re added to your balance.
 
 ## What to do if your payout is on hold
 
