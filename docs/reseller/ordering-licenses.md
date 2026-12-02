@@ -56,7 +56,7 @@ At the end of the period, we send you one invoice for all the licenses you gener
 | *Processing* | We’re processing your payment |
 | *Paid* | The payment is received. The licenses are generated |
 | *Failed* | The payment didn’t go through. If you need help, email us at [b2b@adguard.com](mailto:b2b@adguard.com) |
-| *Cancelled* | The order was canceled |
+| *Canceled* | The order was canceled |
 
 To cancel an unpaid order, open it and click *Cancel order*.
 
