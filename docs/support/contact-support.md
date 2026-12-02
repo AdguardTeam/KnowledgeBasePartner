@@ -55,7 +55,7 @@ Never send your password or two-factor authentication codes to anyone, including
 
 ### Can I contact you on Telegram or WhatsApp?
 
-Please use tickets in the Partner Portal or email. That’s how we keep track of every request.
+Use tickets in the Partner Portal or email. That’s how we keep track of every request.
 
 ### I can’t log in. How do I contact you?
 
