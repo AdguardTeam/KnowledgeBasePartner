@@ -33,8 +33,6 @@ If you mostly promote AdGuard VPN, see the [AdGuard VPN affiliate program](https
 
 1. In the *Promo codes* block, click *Request promo code*.
 
-    ![Promo codes block in the AdGuard Partner Portal with the Request promo code button](https://cdn.adtidy.org/content/kb/partner/tracking/tracking-promo-codes-request-button.png)
-
 1. Select the products you need codes for.
 
 1. In *URL of your website, blog, or social media page*, enter the place where you’ll share the code.
@@ -44,8 +42,6 @@ If you mostly promote AdGuard VPN, see the [AdGuard VPN affiliate program](https
 1. Optional: in *Comment*, suggest the text of your code, such as YOURNAME30. Short codes are easier to remember and type.
 
 1. Click *Send*.
-
-    ![Request promo code window with product options and campaign description fields](https://cdn.adtidy.org/content/kb/partner/tracking/tracking-promo-codes-request-form.png)
 
 You’ll see *Ticket #… created*. Your request becomes a support ticket, and we’ll contact you there to discuss the details. When your code is ready, it appears in *Promo codes*.
 
@@ -60,8 +56,6 @@ Each code you get has its own card in *Promo codes*:
 - *Product*: the product the code applies to. *All products* means the code works for every product.
 - *Usage*: how often the code has been used.
 - A checkout link with your partner ID and code already added. Click *Copy link* to copy it.
-
-![Promo code card with start and end dates, discount, product, usage, and Copy link](https://cdn.adtidy.org/content/kb/partner/tracking/tracking-promo-codes-code-card.png)
 
 ## How to share your code
 

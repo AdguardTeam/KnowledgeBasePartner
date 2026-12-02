@@ -23,8 +23,6 @@ You order licenses in the Partner Portal, in *Orders and payments*. On the prepa
 
 1. Click *Continue*.
 
-    ![New order form with product, license type, duration, and quantity fields](https://cdn.adtidy.org/content/kb/partner/reseller/reseller-ordering-licenses-new-order.png)
-
 You’ll see the *Order details* with the invoice number.
 
 If your account has a sales territory, you’ll see it in the order form. Sell licenses only in this region. See [Reseller rules](/reseller/reseller-rules).
