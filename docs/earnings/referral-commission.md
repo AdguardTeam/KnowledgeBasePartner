@@ -31,7 +31,7 @@ Share the link with people who may want to promote AdGuard: other bloggers, cont
 
 1. In *Report by*, select *By referral*.
 
-    ![Affiliate statistics report by referral with usernames, registration dates, and revenue](https://cdn.adtidy.org/content/kb/partner/earnings/earnings-referral-commission-report.png)
+    ![Affiliate statistics report by referral with usernames, registration dates, and revenue](https://cdn.adtidy.org/content/kb/partner/earnings/earnings-referral-commission-report.png?v=20261203)
 
 For each referral, you’ll see:
 
