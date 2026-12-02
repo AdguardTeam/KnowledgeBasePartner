@@ -80,7 +80,7 @@ On prepaid, after we receive your payment. On postpaid, right after you place th
 
 ### Which currencies can I pay in?
 
-Many. Prices and currency are set automatically based on your region.
+Prices and the currency are set automatically based on your region.
 
 ### Why can’t I place an order?
 
