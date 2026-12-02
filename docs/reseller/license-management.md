@@ -17,7 +17,7 @@ In *Licenses*, you see every license key [you’ve ordered](/reseller/ordering-l
 
 At the top, you’ll see license counters by product. Click a number to filter the list.
 
-![Licenses page in the AdGuard Partner Portal with key counters and the list of licenses](https://cdn.adtidy.org/content/kb/partner/reseller/reseller-license-management-licenses.png)
+![Licenses page in the AdGuard Partner Portal with key counters and the list of licenses](https://cdn.adtidy.org/content/kb/partner/reseller/reseller-license-management-licenses.png?v=20261203)
 
 The list shows the *License key*, *Product*, *Type*, *Status*, *Created*, *Expiry*, *Order #*, and *Comment* of each license. To save the list, click *Export to CSV*.
 
