@@ -51,7 +51,7 @@ Yes. Request a code in *Promo tools* → *Promo codes*. Each code works for six 
 
 No, but you can request a new code. Replace the old code everywhere you published it.
 
-### Where do users enter the promo code on iPhone or Android?
+### Where do users enter the promo code on Android or iPhone?
 
 AdGuard apps for Android and iOS don’t have a promo code field. Enter the code on adguard.com at checkout, the license is linked to your account, so after purchase just sign in to the app with the same email.
 
