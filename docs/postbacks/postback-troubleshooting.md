@@ -12,7 +12,7 @@ When you send a test request in *Check connection*, we show the response from yo
 | Message | What to do |
 | --- | --- |
 | *Unrecognized variables* | Use only variables from our list. Until you fix it, you can’t add the URL or check the connection. See [Postback parameters](/postbacks/postback-parameters) |
-| *Required for attribution: \{aid\}, \{externalid\}* | Add the required variables to your URL |
+| *Required for attribution: \{aid\}, \{externalid\}* | These are added automatically if missing. All other variables must be added manually |
 | *Please specify at least one URL parameter* | Add at least one parameter with a variable to the URL |
 | *The URL points to a non-routable host* | Use a public URL that can be reached from the internet |
 | *To protect sensitive data, use HTTPS instead of HTTP* | Change the URL to HTTPS |

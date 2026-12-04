@@ -61,7 +61,7 @@ Each code you get has its own card in *Promo codes*:
 - *Usage*: how often the code has been used.
 - A checkout link with your partner ID and code already added. Click *Copy link* to copy it.
 
-![Promo code card with start and end dates, discount, product, usage, and Copy link*mobile](https://cdn.adtidy.org/content/kb/partner/tracking/tracking-promo-codes-code-card.png?v=20261203)
+![Promo code card with start and end dates, discount, product, usage, and Copy link](https://cdn.adtidy.org/content/kb/partner/tracking/tracking-promo-codes-code-card.png?v=20261203)
 
 ## How to share your code
 
@@ -71,7 +71,7 @@ You can share the code in three ways:
 - **The checkout link from the code card.** The discount is already applied when the page opens.
 - **A promo page with your code.** Add `&promoCode=YOURCODE` to your promo page link, for example `https://adguard-vpn.com/promotion.html?aid=YOUR_ID&promoCode=YOURCODE`. The discount will be displayed on the page.
 
-Promo codes work only on our websites. AdGuard apps for iOS don’t have a promo code field, so customers on iPhone and iPad should buy on our website and then log in to the app with the same email address.
+Promo codes work only on our websites. AdGuard apps for Android and iOS don’t have a promo code field, so customers should buy on our website and then log in to the app with the same email address.
 
 ## How sales with your code are credited
 

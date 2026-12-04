@@ -19,7 +19,7 @@ In your postback URL, you use variables in curly braces, such as `{externalid}`.
 | `{country}` | string | The user’s country, as a two-letter code | `US` |
 | `{price}` | string | Your commission for this conversion, in US dollars, with a period for cents | `9.99` |
 
-`{aid}` and `{externalid}` are required for attribution. Add them to your tracking link too: `aid` is already in your affiliate link, and `externalid` is the click ID that you add. See [Set up a postback URL](/postbacks/setup-postback-url).
+`{aid}` and `{externalid}` are required for attribution. We add them to the postback URL automatically if they’re missing. All other variables must be added manually. Add `externalid` to your tracking link too: `aid` is already in your affiliate link, and `externalid` is the click ID that you add. See [Set up a postback URL](/postbacks/setup-postback-url).
 
 `{source}` contains the subaccount from the `source` parameter of your link. See [Subaccounts](/tracking/subaccounts).
 

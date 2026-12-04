@@ -29,7 +29,7 @@ Before you start, get the postback URL of your tracker or server. For examples, 
 
     `https://your-tracker.com/postback?clickid={externalid}&payout={price}&status={type}&aid={aid}`
 
-1. Below the field, click the variables you want to add. `{aid}` and `{externalid}` are required: without them, we can’t attribute conversions to you. If they’re missing, we add them to the URL automatically. We also recommend `{eventid}`: it helps prevent counting the same conversion twice.
+1. Below the field, click the variables you want to add. `{aid}` and `{externalid}` are required: without them, we can’t attribute conversions to you. If they’re missing, we add them to the URL automatically, both when you click *Add* and when you click *Check connection*. All other variables must be added manually. We also recommend `{eventid}`: it helps prevent counting the same conversion twice.
 
     ![Add postback URL window with the HTTP method, event types, and postback URL fields](https://cdn.adtidy.org/content/kb/partner/postbacks/postbacks-setup-postback-url-add-form.png?v=20261203)
 
@@ -39,7 +39,7 @@ Before you start, get the postback URL of your tracker or server. For examples, 
 
 Your postback URL appears on the *Set up postback URL* page.
 
-If you paste a URL where parameter names match our variables, such as `aid=12345`, we replace the values with variables, like `aid={aid}`. Parameters with other names are sent as they are. If the URL doesn’t start with `https://`, we add it.
+If you paste a URL where parameter names match our variables, such as `aid=12345`, we replace the values with variables, like `aid={aid}`. Parameters with other names are sent as they are. If the URL doesn’t start with `https://`, we add it. If a name in curly braces isn’t on our list, you can’t save the URL. See [Postback troubleshooting](/postbacks/postback-troubleshooting).
 
 ## Add the click ID to your affiliate links
 

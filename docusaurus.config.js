@@ -69,7 +69,7 @@ module.exports = {
       hideOnScroll: true,
       title: '',
       logo: {
-        alt: 'AdGuard Partner',
+        alt: 'AdGuard Partners',
         src: 'img/logo.svg',
         srcDark: 'img/logo_dark.svg',
       },
@@ -95,7 +95,7 @@ module.exports = {
     footer: {
       style: 'light',
       logo: {
-        alt: 'AdGuard Partner program',
+        alt: 'AdGuard Partners',
         src: 'img/logo_dark.svg',
         srcDark: 'img/logo_dark.svg',
       },

@@ -30,7 +30,7 @@ The installation link downloads the app with your partner ID already inside. If 
 
 For AdGuard Ad Blocker, the Android link downloads the app file (APK) with your partner ID. App files downloaded from other websites don’t contain your partner ID.
 
-For AdGuard VPN, use the Android installation link from *Promo tools*. There’s no separate AdGuard VPN app file with your partner ID.
+For AdGuard VPN on Android, the install is credited via the Google Play install referrer: your partner ID is passed in the `referrer` parameter and linked to the installation on first launch. There’s no separate APK with a built-in partner ID, the link always leads to Google Play.
 
 For apps installed from Google Play through your link, the install is credited to you, and so are later purchases in the app.
 
@@ -38,7 +38,7 @@ For apps installed from Google Play through your link, the install is credited t
 
 The iOS link opens the App Store. We record the click, and when the person installs the app, the install is credited to you. Purchases in the app are credited to you too.
 
-AdGuard apps for iOS don’t have a promo code field. If you share a promo code with people who use iPhone or iPad, ask them to buy on our website and then log in to the app with the same email address. See [Promo codes](/tracking/promo-codes).
+AdGuard apps for Android and iOS don’t have a promo code field. If you share a promo code with people who use Android, iPhone, or iPad, ask them to buy on our website and then log in to the app with the same email address. See [Promo codes](/tracking/promo-codes).
 
 ## Android TV
 
@@ -62,9 +62,9 @@ Yes. Purchases through the App Store and Google Play count if the person install
 
 No. There’s no AdGuard VPN app file with your partner ID. Use the installation link from *Promo tools*.
 
-### Why can’t my iPhone audience enter my promo code in the app?
+### Why can’t my Android or iPhone audience enter my promo code in the app?
 
-AdGuard apps for iOS don’t have a promo code field. Ask your audience to buy on our website with your code and then log in to the app with the same email address.
+AdGuard apps for Android and iOS don’t have a promo code field. Ask your audience to buy on our website with your code and then log in to the app with the same email address.
 
 ### Does AdGuard DNS have installation links?
 

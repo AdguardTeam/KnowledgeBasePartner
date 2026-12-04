@@ -40,7 +40,7 @@ We send postbacks only for conversions that are credited to you. See [How sales 
 ## What you need
 
 - A server or a tracker that can receive requests at a public URL
-- A postback URL with our variables, such as `{aid}`, `{externalid}`, and `{price}`. `{aid}` and `{externalid}` are required. See [Postback parameters](/postbacks/postback-parameters)
+- A postback URL with our variables, such as `{aid}`, `{externalid}`, and `{price}`. `{aid}` and `{externalid}` are required and added automatically if missing; all other variables must be added manually. See [Postback parameters](/postbacks/postback-parameters)
 - The click ID in your AdGuard links: add `&externalid=` with your tracker’s click ID to each link
 
 ## Good to know
