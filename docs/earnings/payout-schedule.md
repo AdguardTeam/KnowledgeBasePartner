@@ -44,7 +44,7 @@ Mellow can send up to $10,000 in one payout, including the 5.5% fee. If your bal
 
 1. Click *Request payout*.
 
-    ![Request payout window with the payout schedule, minimum amounts, and the amount available for withdrawal](https://cdn.adtidy.org/content/kb/partner/earnings/earnings-payout-schedule-request-payout.png?v=20261204b)
+    ![Request payout window with the payout schedule, minimum amounts, and the amount available for withdrawal](https://cdn.adtidy.org/content/kb/partner/earnings/earnings-payout-schedule-request-payout.png?v=20261206)
 
 1. Check the amount under *Available for withdrawal* and the account that will receive the money.
 
