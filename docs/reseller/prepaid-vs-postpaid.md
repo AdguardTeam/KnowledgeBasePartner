@@ -11,13 +11,15 @@ AdGuard resellers pay for licenses in one of two ways. New resellers start with 
 
 | | Prepaid | Postpaid |
 | --- | --- | --- |
-| Who it’s for | New and smaller resellers, fewer than 100 licenses a month | Large partners with 100 or more licenses a month on a regular basis |
+| Who it’s for | New and smaller resellers, up to 100 licenses a month, not including 100 | Large partners with 100 or more licenses a month on a regular basis |
 | Contract | Not required | Signed distribution agreement |
 | How you pay | You pay for each order before we generate the licenses | You generate licenses when you need them and pay one invoice for the period |
 | Discounts | Volume discounts from the reseller price list | Individual terms, including higher discounts |
 | API access | Usually not available | On request |
 
 *Billing terms as of 14 October 2026*
+
+Exactly 100 licenses a month is already postpaid.
 
 ## Prepaid
 
