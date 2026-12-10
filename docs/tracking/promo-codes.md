@@ -61,7 +61,7 @@ Each code you get has its own card in *Promo codes*:
 - *Usage*: how often the code has been used.
 - A checkout link with your partner ID and code already added. Click *Copy link* to copy it.
 
-![Promo code card with start and end dates, discount, product, usage, and Copy link](https://cdn.adtidy.org/content/kb/partner/tracking/tracking-promo-codes-code-card.png?v=20261203)
+![Promo code card with start and end dates, discount, product, usage, and Copy link *mobile](https://cdn.adtidy.org/content/kb/partner/tracking/tracking-promo-codes-code-card.png?v=20261203)
 
 ## How to share your code
 
