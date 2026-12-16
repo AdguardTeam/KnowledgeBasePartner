@@ -41,7 +41,7 @@ If you mostly promote AdGuard VPN, see the [AdGuard VPN affiliate program](https
 
 1. In *Campaign description*, describe how you’ll promote AdGuard. For example: one post and five stories about VPN pros and cons, with the code at the end of the post.
 
-1. Optional: in *Comment*, suggest the text of your code, such as YOURNAME30. Short codes are easier to remember and type.
+1. In *Preferred code name and discount (optional)*, you can suggest the text of your code and the discount, such as YOURNAME30. Short codes are easier to remember and type.
 
 1. Click *Send*.
 

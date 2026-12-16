@@ -53,7 +53,7 @@ No, but you can request a new code. Replace the old code everywhere you publishe
 
 ### Where do users enter the promo code on Android or iPhone?
 
-AdGuard apps for Android and iOS don’t have a promo code field. Enter the code on adguard.com at checkout, the license is linked to your account, so after purchase just sign in to the app with the same email.
+AdGuard apps for Android and iOS don’t have a promo code field. Customers enter the code at checkout on our website and then sign in to the app with the same email address.
 
 ### Do purchases in the App Store and Google Play count?
 
