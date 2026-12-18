@@ -16,6 +16,11 @@ files:
     translation: /i18n/%two_letters_code%/**/%original_file_name%
     languages_mapping: *languages_mapping
     update_option: 'update_as_unapproved'
+    # Docs content is sourced from /docs/**/* below; the en copies under
+    # current/ exist only for structural parity and must not create
+    # duplicate Crowdin sources exporting to the same translation paths.
+    ignore:
+      - "/i18n/en/docusaurus-plugin-content-docs/current/**"
   - source: /docs/**/*
     translation: /i18n/%two_letters_code%/docusaurus-plugin-content-docs/current/**/%original_file_name%
     languages_mapping: *languages_mapping
