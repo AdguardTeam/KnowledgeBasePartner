@@ -45,7 +45,7 @@ If you mostly promote AdGuard VPN, see the [AdGuard VPN affiliate program](https
 
 1. Click *Send*.
 
-    ![Request promo code window with product options and campaign description fields](https://cdn.adtidy.org/content/kb/partner/tracking/tracking-promo-codes-request-form.png?v=20261203)
+    ![Request promo code window with product options and campaign description fields](https://cdn.adtidy.org/content/kb/partner/tracking/tracking-promo-codes-request-form.png?v=20261218)
 
 You’ll see *Ticket #… created*. Your request becomes a support ticket, and we’ll contact you there to discuss the details. When your code is ready, it appears in *Promo codes*.
 
