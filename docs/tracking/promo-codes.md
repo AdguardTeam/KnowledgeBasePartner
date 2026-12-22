@@ -55,11 +55,11 @@ Before you request a code, read Section 7 of the [Terms and Conditions](https://
 
 Each code you get has its own card in *Promo codes*:
 
-- *Start date* and *End date*: the code works only between these dates.
 - *Discount*: the discount that customers get.
-- *Product*: the product the code applies to. *All products* means the code works for every product.
-- *Usage*: how often the code has been used.
-- A checkout link with your partner ID and code already added. Click *Copy link* to copy it.
+- *Status*: shows whether the code is active.
+- *Start date* and *End date*: the code works only between these dates.
+- *Usage*: how many times the code has been used.
+- *Link*: a checkout link with your partner ID and code already added. Click *Copy link* to copy it.
 
 ![Promo code card with start and end dates, discount, product, usage, and Copy link *mobile](https://cdn.adtidy.org/content/kb/partner/tracking/tracking-promo-codes-code-card.png?v=20261210)
 
