@@ -55,13 +55,14 @@ Before you request a code, read Section 7 of the [Terms and Conditions](https://
 
 Each code you get has its own card in *Promo codes*:
 
+- *Code*: your promo code. Click the icon next to it to copy it.
 - *Discount*: the discount that customers get.
 - *Status*: shows whether the code is active.
 - *Start date* and *End date*: the code works only between these dates.
 - *Usage*: how many times the code has been used.
 - *Link*: a checkout link with your partner ID and code already added. Click *Copy link* to copy it.
 
-![Promo code card with start and end dates, discount, product, usage, and Copy link *mobile](https://cdn.adtidy.org/content/kb/partner/tracking/tracking-promo-codes-code-card.png?v=20261222)
+![Promo code card with the code, discount, status, start and end dates, usage, and the Copy link button *mobile](https://cdn.adtidy.org/content/kb/partner/tracking/tracking-promo-codes-code-card.png?v=20261223)
 
 ## How to share your code
 
