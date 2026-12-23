@@ -21,7 +21,7 @@ module.exports = {
       removeLegacyPostBuildHeadAttribute: true,
     },
   },
-  title: 'AdGuard Partner program',
+  title: 'AdGuard Partners',
   tagline: 'Knowledge Base for AdGuard Partner program',
   url: url,
   baseUrl: baseUrl,
@@ -38,7 +38,7 @@ module.exports = {
   themes: ['docusaurus-theme-search-typesense'],
   i18n: {
     defaultLocale: 'en',
-    locales: ['en', 'ru'],
+    locales: ['en'],
   },
   headTags: [
     {
@@ -69,7 +69,7 @@ module.exports = {
       hideOnScroll: true,
       title: '',
       logo: {
-        alt: 'AdGuard Partner',
+        alt: 'AdGuard Partners',
         src: 'img/logo.svg',
         srcDark: 'img/logo_dark.svg',
       },
@@ -86,16 +86,6 @@ module.exports = {
           label: 'official_website',
         },
         {
-          type: 'localeDropdown',
-          position: 'right',
-          dropdownItemsAfter: [
-            {
-              to: '/miscellaneous/update-kb',
-              label: 'Help Us Translate',
-            },
-          ],
-        },
-        {
           href: 'https://github.com/AdguardTeam/KnowledgeBasePartner',
           label: 'GitHub',
           position: 'right',
@@ -105,7 +95,7 @@ module.exports = {
     footer: {
       style: 'light',
       logo: {
-        alt: 'AdGuard Partner program',
+        alt: 'AdGuard Partners',
         src: 'img/logo_dark.svg',
         srcDark: 'img/logo_dark.svg',
       },
@@ -151,6 +141,7 @@ module.exports = {
           editUrl:
             'https://github.com/AdguardTeam/KnowledgeBasePartner/edit/master/',
         },
+        blog: false,
         theme: {
           customCss: require.resolve('./src/css/custom.css'),
         },
