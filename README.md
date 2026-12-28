@@ -55,6 +55,11 @@ This command generates static content into the `build` directory and can be serv
 
 ## How to translate
 
-Translations are not set up yet. Once the translation project is created, localization files will be managed via Crowdin (the `i18n` folder is added to `.gitignore`).
+Translations are managed on [Weblate](https://weblate.service.agrd.dev/projects/partner-kb/) in the *AdGuard Partner Knowledge Base* project:
+
+- English source strings live in this repository: article content in `docs`, UI strings in `i18n/en`.
+- After changing UI strings or adding new files, run `pnpm write-translations` and commit the generated JSON files — Weblate picks up new strings from git automatically.
+- Translators work on Weblate, and translated files under `i18n/<lang>` come back to this repository as pull requests from Weblate. Don't edit them by hand.
+- Project terminology is maintained in the glossary on Weblate.
 
 [vscode-markdownlint]: https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint
