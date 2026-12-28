@@ -1,0 +1,67 @@
+name: Sync with Weblate
+
+on:
+  push:
+    branches:
+      - "master"
+  schedule:
+    - cron: "0 */4 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: weblate-sync
+  cancel-in-progress: false
+
+env:
+  WEBLATE_API: https://weblate.service.agrd.dev/api
+
+jobs:
+  update-weblate:
+    name: Push English strings to Weblate
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Weblate repository pull
+        run: |
+          curl -sS -f -X POST \
+            -H "Authorization: Token ${{ secrets.WEBLATE_TOKEN }}" \
+            -H "Content-Type: application/json" \
+            -d '{"operation": "pull"}' \
+            "$WEBLATE_API/projects/partner-kb/repository/"
+
+  import-translations:
+    name: Pull translations from Weblate
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Merge translations from Weblate
+        run: |
+          git config user.name "weblate-sync-bot"
+          git config user.email "noreply@github.com"
+          components="code navbar footer docs-categories docs-intro docs-update-kb"
+          for slug in $components; do
+            git remote add "weblate-$slug" "https://weblate.service.agrd.dev/git/partner-kb/$slug/"
+            git fetch --no-tags "weblate-$slug" master
+            if [ -n "$(git rev-list HEAD..FETCH_HEAD)" ]; then
+              git merge --no-ff -m "Merge translations from Weblate ($slug)" FETCH_HEAD
+            fi
+          done
+
+      - name: Create pull request
+        uses: peter-evans/create-pull-request@v6
+        with:
+          token: ${{ secrets.BOT_GITHUB_TOKEN || github.token }}
+          commit-message: automatically import translations from Weblate
+          title: Update translations from Weblate
+          body: Translations are synced from Weblate
+          reviewers: |
+            el-termikael
+            vbagirov
+          branch: weblate-translations
+          delete-branch: true
