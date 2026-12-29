@@ -1,18 +1,18 @@
 ---
-title: Updating the Knowledge Base
+title: Обновление базы знаний
 sidebar_position: 2
 ---
 
-The goal of AdGuard Partner program Knowledge Base is to provide everyone with the most up-to-date information on all kinds of AdGuard-related topics. But things constantly change, and sometimes an article doesn't reflect the current state of things anymore.
+Цель базы знаний Партнёрской программы AdGuard — предоставлять всем самую актуальную информацию на все темы, связанные с AdGuard. Но всё постоянно меняется, и иногда статья уже не отражает текущее положение вещей.
 
-This is why we placed all of our KB content on [GitHub](https://github.com/AdguardTeam/KnowledgeBasePartner), and now literally anyone can contribute to it by suggesting edits and translations to existing articles, as well as totally new ones.
+Именно поэтому мы разместили весь контент базы знаний на [GitHub](https://github.com/AdguardTeam/KnowledgeBasePartner), и теперь буквально каждый может внести свой вклад: предложить правки и переводы к существующим статьям, а также создать совершенно новые.
 
-## How to suggest a change or write a new article {#suggest-change}
+## Как предложить изменение или написать новую статью {#suggest-change}
 
-You can suggest changes to current articles and add new ones to our Knowledge Base using the functionality of GitHub mentioned above. If you are unfamiliar with principles of working with the platform, start by reading [GitHub documentation](https://docs.github.com/en).
+Вы можете предлагать изменения к текущим статьям и добавлять новые в нашу базу знаний, используя описанные выше возможности GitHub. Если вы не знакомы с принципами работы с платформой, начните с изучения [документации GitHub](https://docs.github.com/en).
 
-Once you are ready to start, work in the [KnowledgeBase repository](https://github.com/AdguardTeam/KnowledgeBasePartner). All texts in our Knowledge Base are written in `Markdown` markup language. Keep this in mind when editing or writing articles. Follow [this link](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) to learn more about Markdown syntax.
+Когда вы будете готовы приступить, работайте в [репозитории KnowledgeBase](https://github.com/AdguardTeam/KnowledgeBasePartner). Все тексты в нашей базе знаний написаны на языке разметки `Markdown`. Учитывайте это при редактировании или написании статей. Перейдите по [этой ссылке](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax), чтобы узнать больше о синтаксисе Markdown.
 
-The Knowledge Base website is built using Docusaurus 3 — a modern static website generator. When suggesting changes or additions, take into account that all documents must comply with the principles of the platform. You can read about them in [Docusaurus Guides](https://docusaurus.io/docs/category/guides).
+Сайт базы знаний создан с помощью Docusaurus 3 — современного генератора статических сайтов. Предлагая изменения или дополнения, учитывайте, что все документы должны соответствовать принципам платформы. Ознакомиться с ними можно в [руководствах Docusaurus](https://docusaurus.io/docs/category/guides).
 
-You can deploy this Knowledge Base locally on your computer to preview the changes you suggest. Detailed instructions on how to do this can be found [in the README file](https://github.com/AdguardTeam/KnowledgeBasePartner#readme) on this Knowledge Base's GitHub page.
+Вы можете развернуть эту базу знаний локально на своём компьютере, чтобы предварительно просмотреть предлагаемые изменения. Подробные инструкции о том, как это сделать, можно найти [в файле README](https://github.com/AdguardTeam/KnowledgeBasePartner#readme) на странице базы знаний на GitHub.
