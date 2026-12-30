@@ -57,7 +57,7 @@ This command generates static content into the `build` directory and can be serv
 
 Translations are managed on [Weblate](https://weblate.service.agrd.dev/projects/partner-kb/) in the *AdGuard Partner Knowledge Base* project. The [sync workflow](.github/workflows/weblate.yml) keeps both sides in sync:
 
-- English source strings live in this repository: article content in `docs`, UI strings in `i18n/en`. After changing UI strings or adding new files, run `pnpm write-translations` and commit the generated JSON files. Pushes to `master` trigger Weblate to pull the new strings automatically.
+- English source strings live in this repository: article content in `docs`, UI strings in `i18n/en`. You never edit `i18n/en` by hand — the sync workflow regenerates it on every push to `master`, and both the regenerated sources and new translations land in the same `Update translations` pull request. Pushes to `master` trigger Weblate to pull the new strings automatically.
 - Translators work on Weblate. Committed translations are merged back into this repository by an `Update translations` pull request from the sync workflow (on every push to `master` and every 4 hours) — translators review and merge it. Don't edit `i18n/<lang>` files by hand.
 - Project terminology is maintained in the glossary on Weblate.
 

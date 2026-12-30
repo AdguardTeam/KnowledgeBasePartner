@@ -39,6 +39,20 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 9
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
       - name: Merge translations from Weblate
         run: |
           git config user.name "weblate-sync-bot"
@@ -52,15 +66,21 @@ jobs:
             fi
           done
 
+      - name: Regenerate English sources
+        run: |
+          pnpm write-translations
+          rsync -a --delete --exclude '_category_.json' docs/ i18n/en/docusaurus-plugin-content-docs/current/
+
       - name: Create pull request
         uses: peter-evans/create-pull-request@v6
         with:
           token: ${{ secrets.BOT_GITHUB_TOKEN || github.token }}
-          commit-message: automatically import translations from Weblate
-          title: Update translations from Weblate
+          commit-message: automatically update translations
+          title: Update translations
           body: Translations are synced from Weblate
           reviewers: |
             el-termikael
             vbagirov
           branch: update-translations
+          base: master
           delete-branch: true
