@@ -1,0 +1,83 @@
+name: Sync with Weblate
+
+on:
+  push:
+    branches:
+      - "master"
+  schedule:
+    - cron: "0 */4 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: weblate-sync
+  cancel-in-progress: false
+
+env:
+  WEBLATE_API: https://weblate.service.agrd.dev/api
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 9
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Sync translations
+        env:
+          WEBLATE_TOKEN: ${{ secrets.WEBLATE_TOKEN }}
+        run: |
+          components="code navbar footer docs-categories docs-intro docs-update-kb"
+
+          # Push English strings: ask Weblate to pull the latest master
+          curl -sS -f -X POST \
+            -H "Authorization: Token $WEBLATE_TOKEN" \
+            -H "Content-Type: application/json" \
+            -d '{"operation": "pull"}' \
+            "$WEBLATE_API/projects/partner-kb/repository/"
+
+          # Pull translations: merge committed translations from Weblate git exports
+          git config user.name "weblate-sync-bot"
+          git config user.email "noreply@github.com"
+          for slug in $components; do
+            git remote add "weblate-$slug" "https://weblate.service.agrd.dev/git/partner-kb/$slug/"
+            git fetch --no-tags "weblate-$slug" master
+            if [ -n "$(git rev-list HEAD..FETCH_HEAD)" ]; then
+              git merge --no-ff -m "Merge translations from Weblate ($slug)" FETCH_HEAD
+            fi
+          done
+
+          # Regenerate English sources (developers never touch i18n/en)
+          pnpm write-translations
+          rsync -a --delete --exclude '_category_.json' docs/ i18n/en/docusaurus-plugin-content-docs/current/
+
+      - name: Create pull request
+        uses: peter-evans/create-pull-request@v6
+        with:
+          token: ${{ secrets.BOT_GITHUB_TOKEN || github.token }}
+          commit-message: automatically update translations
+          title: Update translations
+          body: Translations are synced from Weblate
+          reviewers: |
+            el-termikael
+            vbagirov
+          branch: update-translations
+          base: master
+          delete-branch: true
