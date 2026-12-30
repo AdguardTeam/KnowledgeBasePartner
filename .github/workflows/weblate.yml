@@ -30,7 +30,6 @@ jobs:
 
   import-translations:
     name: Pull translations from Weblate
-    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -63,5 +62,5 @@ jobs:
           reviewers: |
             el-termikael
             vbagirov
-          branch: weblate-translations
+          branch: update-translations
           delete-branch: true
