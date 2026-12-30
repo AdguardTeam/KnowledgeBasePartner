@@ -12,9 +12,7 @@
     "serve": "docusaurus serve",
     "write-translations": "docusaurus write-translations",
     "write-heading-ids": "docusaurus write-heading-ids",
-    "lint:md": "markdownlint .",
-    "tr:pull": "bash scripts/weblate.sh pull",
-    "tr:push": "bash scripts/weblate.sh push"
+    "lint:md": "markdownlint ."
   },
   "dependencies": {
     "@docusaurus/core": "3.10.0",
