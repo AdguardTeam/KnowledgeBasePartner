@@ -1,7 +1,7 @@
 ---
-title: Overview
+title: Обзор
 sidebar_position: 1
 slug: /
 ---
 
-## What is AdGuard Partner program?
+## Что такое Партнёрская программа AdGuard?
