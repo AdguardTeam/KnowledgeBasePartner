@@ -16,20 +16,7 @@ env:
   WEBLATE_API: https://weblate.service.agrd.dev/api
 
 jobs:
-  update-weblate:
-    name: Push English strings to Weblate
-    runs-on: ubuntu-latest
-    steps:
-      - name: Trigger Weblate repository pull
-        run: |
-          curl -sS -f -X POST \
-            -H "Authorization: Token ${{ secrets.WEBLATE_TOKEN }}" \
-            -H "Content-Type: application/json" \
-            -d '{"operation": "pull"}' \
-            "$WEBLATE_API/projects/partner-kb/repository/"
-
-  import-translations:
-    name: Pull translations from Weblate
+  build:
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -53,11 +40,22 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
-      - name: Merge translations from Weblate
+      - name: Sync translations
+        env:
+          WEBLATE_TOKEN: ${{ secrets.WEBLATE_TOKEN }}
         run: |
+          components="code navbar footer docs-categories docs-intro docs-update-kb"
+
+          # Push English strings: ask Weblate to pull the latest master
+          curl -sS -f -X POST \
+            -H "Authorization: Token $WEBLATE_TOKEN" \
+            -H "Content-Type: application/json" \
+            -d '{"operation": "pull"}' \
+            "$WEBLATE_API/projects/partner-kb/repository/"
+
+          # Pull translations: merge committed translations from Weblate git exports
           git config user.name "weblate-sync-bot"
           git config user.email "noreply@github.com"
-          components="code navbar footer docs-categories docs-intro docs-update-kb"
           for slug in $components; do
             git remote add "weblate-$slug" "https://weblate.service.agrd.dev/git/partner-kb/$slug/"
             git fetch --no-tags "weblate-$slug" master
@@ -66,8 +64,7 @@ jobs:
             fi
           done
 
-      - name: Regenerate English sources
-        run: |
+          # Regenerate English sources (developers never touch i18n/en)
           pnpm write-translations
           rsync -a --delete --exclude '_category_.json' docs/ i18n/en/docusaurus-plugin-content-docs/current/
 
